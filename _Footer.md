@@ -1,1 +1,0 @@
-[Criação do banco de dados](https://github.com/Yamilla/carvavi/wiki/Cria%C3%A7%C3%A3o-do-banco-de-dados)

@@ -2,4 +2,4 @@
 
 2. Após a instalação do XAMPP, clone o repositório da página Web dentro da pasta /xampp/htdocs para sua máquina utilizando o comando:
 
-https://github.com/Yamilla/carvavi.wiki.git
+git clone https://github.com/Yamilla/carvavi.git

@@ -1,0 +1,1 @@
+Baixe a versão 8.1.10 ou superior do XAMPP por esse [link](https://www.apachefriends.org/pt_br/index.html).

@@ -4,4 +4,4 @@
 
 * [Criação do banco de dados](https://github.com/Yamilla/carvavi/wiki/Cria%C3%A7%C3%A3o-do-banco-de-dados).
 
-* [Inicialização do sistema]
+* [Inicialização do sistema](https://github.com/Yamilla/carvavi/wiki/Inicializa%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o).

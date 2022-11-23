@@ -25,7 +25,7 @@ Após o funcionário ser cadastrado é possível visualizar os funcionários cad
 
 ![Captura de Tela (26)](https://user-images.githubusercontent.com/42920448/203456682-a9089e60-fddb-41b2-bd98-4e2feae9107e.png)
 
-Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.
+Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.(Como o funcionário tem muitos campos acabou que não coube na imagem para mostrar)
 ![Captura de Tela (27)](https://user-images.githubusercontent.com/42920448/203456871-4bd63a20-19a4-45a5-b8f0-0d02bf3b425d.png)
 
 # Área do técnico de enfermagem
@@ -54,3 +54,16 @@ No botão visualizar mostrará os dados da vacina e terá dois botões alterar e
 
 No botão alterar abrirá um formulário já preenchido para ser alterado onde for necessário.
 ![Captura de Tela (33)](https://user-images.githubusercontent.com/42920448/203458834-00063934-8c69-4104-a37f-ccf22c82ee89.png)
+
+Para cadastrar um paciente será um formulário, após preenchido, salvar. (Como o paciente tem muitos campos acabou que não coube na imagem para mostrar)
+![Captura de Tela (34)](https://user-images.githubusercontent.com/42920448/203459129-2dc78be5-4c35-40b8-95ff-c4a065c90f5f.png)
+
+Em pacientes cadastrados mostra os pacientes cadastrados com seus dados logo na frente três botões alterar, excluir e vacinar.
+![Captura de Tela (35)](https://user-images.githubusercontent.com/42920448/203459567-96ba8ebc-04f3-4f23-bce8-59693cedc84e.png)
+
+No botão alterar abrirá um formulário já preenchido para realizar as alterações onde for necessário, após isso salvar. (Como o paciente tem muitos campos acabou que não coube na imagem para mostrar)
+![Captura de Tela (36)](https://user-images.githubusercontent.com/42920448/203459833-8df11005-8339-46e4-b4c0-b20e0029fcd9.png)
+
+No botão vacinar abrirá um formulário para preencher com a vacina que foi aplicada no paciente.
+
+![Captura de Tela (39)](https://user-images.githubusercontent.com/42920448/203460168-0d88d8ae-eb6d-402f-a3ce-fcf7fee952da.png)

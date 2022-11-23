@@ -31,10 +31,12 @@ Após clicar no botão alterar será aberta uma tela com formulário já preench
 # Área do técnico de enfermagem
 
 O técnico enfermagem entra com seu usuário e senha que foi cadastrado pelo administrador.
-![Captura de Tela (19)](https://user-images.githubusercontent.com/42920448/203457077-70fc33e1-ce35-41eb-9970-cbf8148fb054.png)
+![Captura de Tela (19)](https://user-images.githubusercontent.com/42920448/203457608-fe0258c8-9036-4b9c-80fe-5357a4de98a7.png)
+
 
 Após entrar no sistema será mostrado a tela principal com varias opções, recomendado começar o cadastrado pelas vacina.
 ![Captura de Tela (28)](https://user-images.githubusercontent.com/42920448/203457331-a0ba3b9d-1f26-4372-9bab-478113fad121.png)
 
 Cadastrar a vacina, primeiramente é cadastrado somente o nome da vacina.
 ![Captura de Tela (30)](https://user-images.githubusercontent.com/42920448/203457488-11257720-18af-4a9e-86e9-2087739fba58.png)
+

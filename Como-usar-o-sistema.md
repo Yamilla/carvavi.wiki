@@ -25,3 +25,8 @@ Após o funcionário ser cadastrado é possível visualizar os funcionários cad
 
 ![Captura de Tela (26)](https://user-images.githubusercontent.com/42920448/203456682-a9089e60-fddb-41b2-bd98-4e2feae9107e.png)
 
+Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.
+![Captura de Tela (27)](https://user-images.githubusercontent.com/42920448/203456871-4bd63a20-19a4-45a5-b8f0-0d02bf3b425d.png)
+
+# Área do técnico de enfermagem
+O técnico enfermagem entra com seu usuário e senha que foi cadastrado pelo administrador.

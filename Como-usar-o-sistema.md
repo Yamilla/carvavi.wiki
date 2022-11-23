@@ -40,10 +40,17 @@ Após entrar no sistema será mostrado a tela principal com varias opções, rec
 Cadastrar a vacina, primeiramente é cadastrado somente o nome da vacina.
 ![Captura de Tela (30)](https://user-images.githubusercontent.com/42920448/203457488-11257720-18af-4a9e-86e9-2087739fba58.png)
 
-Após cadastrar o nome da vacina, ir em vacinas cadastradas, onde mostra o nome das vacina com botões na frente incluir dados da vacina que é um cadastro dos restantes dados presentes nas vacinas e visualizar que é ver esses dados.
+Após cadastrar o nome da vacina, ir em vacinas cadastradas, onde mostrará o nome das vacina com botões na frente incluir dados da vacina que é um cadastro dos restantes dados presentes nas vacinas e visualizar que é ver esses dados.
+![Captura de Tela (30)](https://user-images.githubusercontent.com/42920448/203458354-7c5a47bb-595b-40b7-a03a-8093aaa15af2.png)
 
-![Captura de Tela (31)](https://user-images.githubusercontent.com/42920448/203457970-fadaf2b6-dc6e-483d-b47f-247ed1218118.png)
 
 No botão incluir dados da vacina será aberta um formulário para preencher o que é solicitado.
 
 ![Captura de Tela (32)](https://user-images.githubusercontent.com/42920448/203458169-eb37fb17-3c3a-40bf-8d39-555f132a4187.png)
+
+No botão visualizar mostrará os dados da vacina e terá dois botões alterar e excluir.
+
+![Captura de Tela (33)](https://user-images.githubusercontent.com/42920448/203458710-99d12fa8-2bd5-48d6-9af4-d2fd5e216c74.png)
+
+No botão alterar abrirá um formulário já preenchido para ser alterado onde for necessário.
+![Captura de Tela (33)](https://user-images.githubusercontent.com/42920448/203458834-00063934-8c69-4104-a37f-ccf22c82ee89.png)

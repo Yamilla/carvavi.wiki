@@ -40,3 +40,10 @@ Após entrar no sistema será mostrado a tela principal com varias opções, rec
 Cadastrar a vacina, primeiramente é cadastrado somente o nome da vacina.
 ![Captura de Tela (30)](https://user-images.githubusercontent.com/42920448/203457488-11257720-18af-4a9e-86e9-2087739fba58.png)
 
+Após cadastrar o nome da vacina, ir em vacinas cadastradas, onde mostra o nome das vacina com botões na frente incluir dados da vacina que é um cadastro dos restantes dados presentes nas vacinas e visualizar que é ver esses dados.
+
+![Captura de Tela (31)](https://user-images.githubusercontent.com/42920448/203457970-fadaf2b6-dc6e-483d-b47f-247ed1218118.png)
+
+No botão incluir dados da vacina será aberta um formulário para preencher o que é solicitado.
+
+![Captura de Tela (32)](https://user-images.githubusercontent.com/42920448/203458169-eb37fb17-3c3a-40bf-8d39-555f132a4187.png)

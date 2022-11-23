@@ -21,3 +21,7 @@ Após realizar o cadastrado da unidade básica de saúde é possível ver as que
 No botão alterar é aberto um formulário com os campos preenchidos, para ser alterado onde for necessário, após a alteração salvar. 
 ![Captura de Tela (25)](https://user-images.githubusercontent.com/42920448/203455868-1aa13cb8-7a5f-473d-8822-036f6ad6e2a9.png)
 
+Após o funcionário ser cadastrado é possível visualizar os funcionários cadastrados, nisso será mostrados os funcionários com seus dados, na frente botões de excluir e alterar.
+
+![Captura de Tela (26)](https://user-images.githubusercontent.com/42920448/203456682-a9089e60-fddb-41b2-bd98-4e2feae9107e.png)
+

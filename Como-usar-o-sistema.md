@@ -9,8 +9,15 @@ login admin e a senha 123.
 Após realizar o login, será aberta a tela principal onde tem varias opções diferentes, primeiramente o administrador tem que cadastrar as unidades básica de saúde.
 ![Captura de Tela (21)](https://user-images.githubusercontent.com/42920448/203454170-4a6cb14e-bb61-4a9f-82de-a28318ac9254.png)
 
-Cadastro da unidade básica de saúde, após preencher os campos clique no botão salvar
+Cadastro da unidade básica de saúde, após preencher os campos clique no botão salvar.
 ![Captura de Tela (23)](https://user-images.githubusercontent.com/42920448/203454522-1798567c-07cb-41e9-b040-96abb76b6826.png)
 
 Cadastro de funcionário, após preencher os campos clique no botão salvar (Como o funcionário tem muitos campos acabou que não coube na imagem para mostrar)
 ![Captura de Tela (22)](https://user-images.githubusercontent.com/42920448/203454611-adb69a32-1a8e-4862-b79d-a56c829d1916.png)
+
+Após realizar o cadastrado da unidade básica de saúde é possível ver as que estão cadastradas com todas os seus determinados dados, nessa janela é possível realizar a atualização dos dados é a exclusão.
+![Captura de Tela (24)](https://user-images.githubusercontent.com/42920448/203455423-f8e9becb-9663-4bac-ba99-1af3b9f484b2.png)
+
+No botão alterar é aberto um formulário com os campos preenchidos, para ser alterado onde for necessário, após a alteração salvar. 
+![Captura de Tela (25)](https://user-images.githubusercontent.com/42920448/203455868-1aa13cb8-7a5f-473d-8822-036f6ad6e2a9.png)
+

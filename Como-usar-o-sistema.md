@@ -70,3 +70,11 @@ No botão vacinar abrirá um formulário para preencher com a vacina que foi apl
 
 No cartão de vacina mostrará nome do paciente e dois botões visualizar vacinas e gerar cartão de vacina.
 ![Captura de Tela (40)](https://user-images.githubusercontent.com/42920448/203460613-a4090727-151a-455b-9175-74e4f9d4d8c5.png)
+
+No visualizar vacina mostrará os nomes das vacinas aplicadas naquele paciente. 
+![Captura de Tela (41)](https://user-images.githubusercontent.com/42920448/203460763-67817b0e-d02c-47f4-8e90-78caf2077ff4.png)
+
+No gerar cartão de vacina é gerado o pdf com os dados do paciente e suas vacinas.
+
+![Captura de Tela (42)](https://user-images.githubusercontent.com/42920448/203461164-a3a6763a-7aca-4ed7-9f42-60b20aeeff15.png)
+

@@ -78,3 +78,17 @@ No gerar cartão de vacina é gerado o pdf com os dados do paciente e suas vacin
 
 ![Captura de Tela (42)](https://user-images.githubusercontent.com/42920448/203461164-a3a6763a-7aca-4ed7-9f42-60b20aeeff15.png)
 
+# Área do paciente
+
+O paciente irá entrar com seu login que foi cadastrado pelo técnico de enfermagem. 
+
+![Captura de Tela (20)](https://user-images.githubusercontent.com/42920448/203461368-3c7ad83b-03cd-48d7-8a54-eb1d208f08f3.png)
+
+Após o login será mostrado a tela principal.
+![Captura de Tela (43)](https://user-images.githubusercontent.com/42920448/203461748-53a8957b-efe8-45db-a514-4f62a5cd059b.png)
+
+Em dados pessoais mostrará os dados do paciente e um botão para gerar seu cartão de vacina.
+![Captura de Tela (44)](https://user-images.githubusercontent.com/42920448/203461897-1a9dd4b8-9b27-4d5d-901e-451331dfd2be.png)
+
+Botão gerar gera o pdf do cartão de vacina.
+![Captura de Tela (42)](https://user-images.githubusercontent.com/42920448/203461952-02d2ac41-d8c1-4d88-8f4c-7f01c1e08904.png)

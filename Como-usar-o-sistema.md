@@ -67,3 +67,6 @@ No botão alterar abrirá um formulário já preenchido para realizar as altera�
 No botão vacinar abrirá um formulário para preencher com a vacina que foi aplicada no paciente.
 
 ![Captura de Tela (39)](https://user-images.githubusercontent.com/42920448/203460168-0d88d8ae-eb6d-402f-a3ce-fcf7fee952da.png)
+
+No cartão de vacina mostrará nome do paciente e dois botões visualizar vacinas e gerar cartão de vacina.
+![Captura de Tela (40)](https://user-images.githubusercontent.com/42920448/203460613-a4090727-151a-455b-9175-74e4f9d4d8c5.png)

@@ -1,8 +1,6 @@
-# Para usar o sistema 
-
 # Área do administrador 
 Para usar o sistema tem que está cadastrado, como usuário inicial que irá ser o administrador, o seu usuário e senha é padrão: 
-login admin e a senha 123.
+login **admin** e a senha **123**.
 
 ![Captura de Tela (18)](https://user-images.githubusercontent.com/42920448/203453415-0d953fd6-a083-498b-805b-4f944acf0596.png)
 
@@ -95,5 +93,5 @@ Após o login será mostrado a tela principal.
 Em dados pessoais mostrará os dados do paciente e um botão para gerar seu cartão de vacina.
 ![Captura de Tela (44)](https://user-images.githubusercontent.com/42920448/203461897-1a9dd4b8-9b27-4d5d-901e-451331dfd2be.png)
 
-Botão gerar gera o pdf do cartão de vacina.
+Botão gerar gera o PDF do cartão de vacina.
 ![Captura de Tela (42)](https://user-images.githubusercontent.com/42920448/203461952-02d2ac41-d8c1-4d88-8f4c-7f01c1e08904.png)

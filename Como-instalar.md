@@ -10,7 +10,6 @@
 
 ```
 cd C:\xampp\htdocs
- 
 ```
 * Faça o clone do repositório carvavi:
 

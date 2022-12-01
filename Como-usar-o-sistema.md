@@ -49,7 +49,6 @@ No botão incluir dados da vacina será aberta um formulário para preencher o q
 No botão visualizar mostrará os dados da vacina e terá dois botões alterar e excluir.
 
 
-
 ![Captura de Tela (33)](https://user-images.githubusercontent.com/42920448/203458710-99d12fa8-2bd5-48d6-9af4-d2fd5e216c74.png)
 
 No botão alterar abrirá um formulário já preenchido para ser alterado onde for necessário.

@@ -5,13 +5,13 @@ No windows:
 
 * Abra o prompt de comando.
 
-Digite o comando para entrar na pasta htdocs:
+* Digite o comando para entrar na pasta htdocs:
 
 ```
 cd C:\xampp\htdocs
  
 ```
-Faça o clone do repositório carvavi:
+* Faça o clone do repositório carvavi:
 
 ```
 git clone https://github.com/Yamilla/carvavi.git

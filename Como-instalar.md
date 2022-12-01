@@ -1,16 +1,19 @@
-1. Baixe a versão 8.1.10 ou superior do XAMPP por esse [link](https://www.apachefriends.org/pt_br/index.html).
+1. Baixe e instale a versão 8.1.10 ou superior do XAMPP por esse [link](https://www.apachefriends.org/pt_br/index.html).
 
-2. Após a instalação do XAMPP, clone o repositório da página Web dentro da pasta /xampp/htdocs para sua máquina utilizando o comando:
+2. Baixe e instale o git por esse [link](https://git-scm.com/download/win)
+
+3. Após a instalação dos programas requeridos nos passos 1 e 2, clone o repositório carvavi para pasta /xampp/htdocs:
 
 > No windows:
 
 * Abra o prompt de comando.
 
-* Digite o comando para entrar na pasta htdocs:
+* Entre na pasta C:\xampp\htdocs:
 
 ```
 cd C:\xampp\htdocs
 ```
+
 * Faça o clone do repositório carvavi:
 
 ```

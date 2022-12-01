@@ -1,4 +1,4 @@
-## Bem vindo(a) a Wiki de carvavi
+## Bem-vindo(a) a Wiki! 
 
 * [Como instalar](https://github.com/Yamilla/carvavi/wiki/Como-instalar).
 

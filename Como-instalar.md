@@ -14,7 +14,7 @@
 cd C:\xampp\htdocs
 ```
 
-* Faça o clone do repositório carvavi
+* Faça o clone do repositório carvavi:
 
 ```
 git clone https://github.com/Yamilla/carvavi.git

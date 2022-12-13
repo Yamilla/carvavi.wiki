@@ -7,4 +7,4 @@
 
 * [Como inicializar](https://github.com/Yamilla/carvavi/wiki/Inicializar-a-aplica%C3%A7%C3%A3o).
 
-* [Como usar](https://github.com/Yamilla/carvavi/wiki/Como-usar-o-sistema).
+* [Como usar](https://github.com/Yamilla/carvavi/wiki/Como-usar-o-sistema)

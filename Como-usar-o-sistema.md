@@ -22,9 +22,10 @@ Após realizar o cadastrado da unidade básica de saúde é possível ver as que
 No botão alterar é aberto um formulário com os campos preenchidos, para ser alterado onde for necessário, após a alteração salvar. 
 ![Captura de Tela (25)](https://user-images.githubusercontent.com/42920448/203455868-1aa13cb8-7a5f-473d-8822-036f6ad6e2a9.png)
 
-Após o técnico de enfermagem ser cadastrado é possível visualizar os técnicos de enfermagem cadastrados, nisso será mostrados os funcionários com seus dados, na frente botões de excluir e alterar.
+Após o técnico de enfermagem ser cadastrado é possível visualizar os técnicos de enfermagem cadastrados, nisso será mostrados os técnicos de enfermagem com seus dados, na frente botões de excluir e alterar.
 
-![Captura de Tela (26)](https://user-images.githubusercontent.com/42920448/203456682-a9089e60-fddb-41b2-bd98-4e2feae9107e.png)
+![tec cadastrados](https://user-images.githubusercontent.com/42920448/209586542-7e25ee19-297c-4672-877a-c6fa47573b07.png)
+
 
 Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.(Como o técnico de enfermagem tem muitos campos acabou que não coube na imagem para mostrar)
 ![Captura de Tela (27)](https://user-images.githubusercontent.com/42920448/203456871-4bd63a20-19a4-45a5-b8f0-0d02bf3b425d.png)

@@ -28,7 +28,8 @@ Após o técnico de enfermagem ser cadastrado é possível visualizar os técnic
 
 
 Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.(Como o técnico de enfermagem tem muitos campos acabou que não coube na imagem para mostrar)
-![Captura de Tela (27)](https://user-images.githubusercontent.com/42920448/203456871-4bd63a20-19a4-45a5-b8f0-0d02bf3b425d.png)
+![alt tec](https://user-images.githubusercontent.com/42920448/209586727-406b6008-44d8-4b88-84e0-1c61edc02ce7.png)
+
 
 # Área do técnico de enfermagem
 

@@ -30,7 +30,8 @@ Após clicar no botão alterar será aberta uma tela com formulário já preench
 # Área do técnico de enfermagem
 
 O técnico enfermagem entra com seu usuário e senha que foi cadastrado pelo administrador.
-![Captura de Tela (19)](https://user-images.githubusercontent.com/42920448/203457608-fe0258c8-9036-4b9c-80fe-5357a4de98a7.png)
+![login tec](https://user-images.githubusercontent.com/42920448/209582300-e2a2c72c-210a-41f7-bfc1-b3736c18716b.png)
+
 
 
 Após entrar no sistema será mostrado a tela principal com varias opções, recomendado começar o cadastrado pelas vacina.
@@ -85,7 +86,8 @@ No gerar cartão de vacina é gerado o pdf com os dados do paciente e suas vacin
 
 O paciente irá entrar com seu login que foi cadastrado pelo técnico de enfermagem. 
 
-![Captura de Tela (20)](https://user-images.githubusercontent.com/42920448/203461368-3c7ad83b-03cd-48d7-8a54-eb1d208f08f3.png)
+![login pac](https://user-images.githubusercontent.com/42920448/209582325-6f1b9371-1308-4cf5-b431-732d17b75aaf.png)
+
 
 Após o login será mostrado a tela principal.
 ![Captura de Tela (43)](https://user-images.githubusercontent.com/42920448/203461748-53a8957b-efe8-45db-a514-4f62a5cd059b.png)

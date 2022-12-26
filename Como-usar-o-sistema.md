@@ -6,13 +6,15 @@ login **admin** e a senha **123**.
 
 
 Após realizar o login, será aberta a tela principal onde tem varias opções diferentes, primeiramente o administrador tem que cadastrar as unidades básica de saúde.
-![Captura de Tela (21)](https://user-images.githubusercontent.com/42920448/203454170-4a6cb14e-bb61-4a9f-82de-a28318ac9254.png)
+![home adm](https://user-images.githubusercontent.com/42920448/209586414-9a9d7de8-16b5-4290-9ef7-5f5972c9be25.png)
+
 
 Cadastro da unidade básica de saúde, após preencher os campos clique no botão salvar.
 ![Captura de Tela (23)](https://user-images.githubusercontent.com/42920448/203454522-1798567c-07cb-41e9-b040-96abb76b6826.png)
 
-Cadastro de funcionário, após preencher os campos clique no botão salvar (Como o funcionário tem muitos campos acabou que não coube na imagem para mostrar)
-![Captura de Tela (22)](https://user-images.githubusercontent.com/42920448/203454611-adb69a32-1a8e-4862-b79d-a56c829d1916.png)
+Cadastro de técnico de enfermagem, após preencher os campos clique no botão salvar (Como o técnico de enfermagem tem muitos campos acabou que não coube na imagem para mostrar)
+![cad enf](https://user-images.githubusercontent.com/42920448/209586444-df938a51-f6c2-4fc0-b7a3-bafa45b46b61.png)
+
 
 Após realizar o cadastrado da unidade básica de saúde é possível ver as que estão cadastradas com todas os seus determinados dados, nessa janela é possível realizar a atualização dos dados é a exclusão.
 ![Captura de Tela (24)](https://user-images.githubusercontent.com/42920448/203455423-f8e9becb-9663-4bac-ba99-1af3b9f484b2.png)
@@ -20,11 +22,11 @@ Após realizar o cadastrado da unidade básica de saúde é possível ver as que
 No botão alterar é aberto um formulário com os campos preenchidos, para ser alterado onde for necessário, após a alteração salvar. 
 ![Captura de Tela (25)](https://user-images.githubusercontent.com/42920448/203455868-1aa13cb8-7a5f-473d-8822-036f6ad6e2a9.png)
 
-Após o funcionário ser cadastrado é possível visualizar os funcionários cadastrados, nisso será mostrados os funcionários com seus dados, na frente botões de excluir e alterar.
+Após o técnico de enfermagem ser cadastrado é possível visualizar os técnicos de enfermagem cadastrados, nisso será mostrados os funcionários com seus dados, na frente botões de excluir e alterar.
 
 ![Captura de Tela (26)](https://user-images.githubusercontent.com/42920448/203456682-a9089e60-fddb-41b2-bd98-4e2feae9107e.png)
 
-Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.(Como o funcionário tem muitos campos acabou que não coube na imagem para mostrar)
+Após clicar no botão alterar será aberta uma tela com formulário já preenchido, após  atualizar os dados só salvar.(Como o técnico de enfermagem tem muitos campos acabou que não coube na imagem para mostrar)
 ![Captura de Tela (27)](https://user-images.githubusercontent.com/42920448/203456871-4bd63a20-19a4-45a5-b8f0-0d02bf3b425d.png)
 
 # Área do técnico de enfermagem

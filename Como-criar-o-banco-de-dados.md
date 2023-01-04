@@ -9,7 +9,9 @@ Após a instalação do XAMPP, é necessário realizar a criação do banco de d
 CREATE DATABASE carvavi;
 ```
 
-4. Após criar o banco de dados, realize o _download_ da [base de dados](https://github.com/Yamilla/carvavi/files/10026751/base.de.dados.zip) em qualquer lugar de sua preferência.
+4. Após criar o banco de dados, realize o _download_ da 
+[base.de.dados.zip](https://github.com/Yamilla/carvavi/files/10347916/base.de.dados.zip)
+ em qualquer lugar de sua preferência.
 
 5. No phpmMyAdmin, ir no banco de dados "carvavi" que foi criado, na aba *importar* e selecione o arquivo .zip decorrente do __download__ realizado no passo 4. Após a importação, as tabelas serão criadas e você estará pronto(a) para [inicializar](https://github.com/Yamilla/carvavi/wiki/Inicializar-a-aplica%C3%A7%C3%A3o) o sistema.
 
